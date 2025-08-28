@@ -1,0 +1,182 @@
+正在啟用 Conda 環境: vits
+已設定使用 GPU: 0
+正在準備輸出目錄...
+音檔將儲存至: test_result_random5/
+資料集紀錄將儲存至: test_random5.jsonl
+========================================
+>>> 正在處理檔案: /mnt/md0/user_brian0427/VITS-fast-fine-tuning/test.txt
+========================================
+
+--- 正在處理原始文本第 0 句 ---
+  [資訊] 文本: 該隻後生流流漂漂，做麼个事就思量毋得。
+  [資訊] 正在從 64 位 Speaker 中隨機選取 5 位...
+  ---------------------------------
+  [生成] 音檔編號: 0, Speaker: 'DF102J2002'
+  [生成] 預計輸出檔名: 0000-DF102J2002.wav
+/home/brian0427/miniconda3/envs/vits/lib/python3.10/site-packages/torch/nn/utils/weight_norm.py:30: UserWarning: torch.nn.utils.weight_norm is deprecated in favor of torch.nn.utils.parametrizations.weight_norm.
+  warnings.warn("torch.nn.utils.weight_norm is deprecated in favor of torch.nn.utils.parametrizations.weight_norm.")
+Building prefix dict from the default dictionary ...
+DEBUG:jieba:Building prefix dict from the default dictionary ...
+Loading model from cache /tmp/jieba.cache
+DEBUG:jieba:Loading model from cache /tmp/jieba.cache
+Loading model cost 0.992 seconds.
+DEBUG:jieba:Loading model cost 0.992 seconds.
+Prefix dict has been built successfully.
+DEBUG:jieba:Prefix dict has been built successfully.
+ㄍㄞˉ ㄓˉ ㄏㄡˋ ㄕㄥˉ ㄌㄧㄡˊㄌㄧㄡˊ ㄆㄧㄠˉㄆㄧㄠˉ， ㄗㄨㄛˋㄇㄜ˙ ㄍㄜˋ ㄕˋ ㄐㄧㄡˋ ㄙˉㄌㄧㄤˊ ㄨˊㄉㄜˊ。
+ length:67
+ length:67
+  [成功] 已將紀錄寫入 test_random5.jsonl
+  ---------------------------------
+  [生成] 音檔編號: 1, Speaker: 'DM106M2017'
+  [生成] 預計輸出檔名: 0001-DM106M2017.wav
+/home/brian0427/miniconda3/envs/vits/lib/python3.10/site-packages/torch/nn/utils/weight_norm.py:30: UserWarning: torch.nn.utils.weight_norm is deprecated in favor of torch.nn.utils.parametrizations.weight_norm.
+  warnings.warn("torch.nn.utils.weight_norm is deprecated in favor of torch.nn.utils.parametrizations.weight_norm.")
+Building prefix dict from the default dictionary ...
+DEBUG:jieba:Building prefix dict from the default dictionary ...
+Loading model from cache /tmp/jieba.cache
+DEBUG:jieba:Loading model from cache /tmp/jieba.cache
+Loading model cost 0.977 seconds.
+DEBUG:jieba:Loading model cost 0.977 seconds.
+Prefix dict has been built successfully.
+DEBUG:jieba:Prefix dict has been built successfully.
+ㄍㄞˉ ㄓˉ ㄏㄡˋ ㄕㄥˉ ㄌㄧㄡˊㄌㄧㄡˊ ㄆㄧㄠˉㄆㄧㄠˉ， ㄗㄨㄛˋㄇㄜ˙ ㄍㄜˋ ㄕˋ ㄐㄧㄡˋ ㄙˉㄌㄧㄤˊ ㄨˊㄉㄜˊ。
+ length:67
+ length:67
+  [成功] 已將紀錄寫入 test_random5.jsonl
+  ---------------------------------
+  [生成] 音檔編號: 2, Speaker: 'DF101J2003'
+  [生成] 預計輸出檔名: 0002-DF101J2003.wav
+/home/brian0427/miniconda3/envs/vits/lib/python3.10/site-packages/torch/nn/utils/weight_norm.py:30: UserWarning: torch.nn.utils.weight_norm is deprecated in favor of torch.nn.utils.parametrizations.weight_norm.
+  warnings.warn("torch.nn.utils.weight_norm is deprecated in favor of torch.nn.utils.parametrizations.weight_norm.")
+Building prefix dict from the default dictionary ...
+DEBUG:jieba:Building prefix dict from the default dictionary ...
+Loading model from cache /tmp/jieba.cache
+DEBUG:jieba:Loading model from cache /tmp/jieba.cache
+Loading model cost 0.979 seconds.
+DEBUG:jieba:Loading model cost 0.979 seconds.
+Prefix dict has been built successfully.
+DEBUG:jieba:Prefix dict has been built successfully.
+ㄍㄞˉ ㄓˉ ㄏㄡˋ ㄕㄥˉ ㄌㄧㄡˊㄌㄧㄡˊ ㄆㄧㄠˉㄆㄧㄠˉ， ㄗㄨㄛˋㄇㄜ˙ ㄍㄜˋ ㄕˋ ㄐㄧㄡˋ ㄙˉㄌㄧㄤˊ ㄨˊㄉㄜˊ。
+ length:67
+ length:67
+  [成功] 已將紀錄寫入 test_random5.jsonl
+  ---------------------------------
+  [生成] 音檔編號: 3, Speaker: 'DF110J2043'
+  [生成] 預計輸出檔名: 0003-DF110J2043.wav
+/home/brian0427/miniconda3/envs/vits/lib/python3.10/site-packages/torch/nn/utils/weight_norm.py:30: UserWarning: torch.nn.utils.weight_norm is deprecated in favor of torch.nn.utils.parametrizations.weight_norm.
+  warnings.warn("torch.nn.utils.weight_norm is deprecated in favor of torch.nn.utils.parametrizations.weight_norm.")
+Building prefix dict from the default dictionary ...
+DEBUG:jieba:Building prefix dict from the default dictionary ...
+Loading model from cache /tmp/jieba.cache
+DEBUG:jieba:Loading model from cache /tmp/jieba.cache
+Loading model cost 0.980 seconds.
+DEBUG:jieba:Loading model cost 0.980 seconds.
+Prefix dict has been built successfully.
+DEBUG:jieba:Prefix dict has been built successfully.
+ㄍㄞˉ ㄓˉ ㄏㄡˋ ㄕㄥˉ ㄌㄧㄡˊㄌㄧㄡˊ ㄆㄧㄠˉㄆㄧㄠˉ， ㄗㄨㄛˋㄇㄜ˙ ㄍㄜˋ ㄕˋ ㄐㄧㄡˋ ㄙˉㄌㄧㄤˊ ㄨˊㄉㄜˊ。
+ length:67
+ length:67
+  [成功] 已將紀錄寫入 test_random5.jsonl
+  ---------------------------------
+  [生成] 音檔編號: 4, Speaker: 'DF108M2083'
+  [生成] 預計輸出檔名: 0004-DF108M2083.wav
+/home/brian0427/miniconda3/envs/vits/lib/python3.10/site-packages/torch/nn/utils/weight_norm.py:30: UserWarning: torch.nn.utils.weight_norm is deprecated in favor of torch.nn.utils.parametrizations.weight_norm.
+  warnings.warn("torch.nn.utils.weight_norm is deprecated in favor of torch.nn.utils.parametrizations.weight_norm.")
+Building prefix dict from the default dictionary ...
+DEBUG:jieba:Building prefix dict from the default dictionary ...
+Loading model from cache /tmp/jieba.cache
+DEBUG:jieba:Loading model from cache /tmp/jieba.cache
+Loading model cost 0.984 seconds.
+DEBUG:jieba:Loading model cost 0.984 seconds.
+Prefix dict has been built successfully.
+DEBUG:jieba:Prefix dict has been built successfully.
+ㄍㄞˉ ㄓˉ ㄏㄡˋ ㄕㄥˉ ㄌㄧㄡˊㄌㄧㄡˊ ㄆㄧㄠˉㄆㄧㄠˉ， ㄗㄨㄛˋㄇㄜ˙ ㄍㄜˋ ㄕˋ ㄐㄧㄡˋ ㄙˉㄌㄧㄤˊ ㄨˊㄉㄜˊ。
+ length:67
+ length:67
+  [成功] 已將紀錄寫入 test_random5.jsonl
+
+--- 正在處理原始文本第 1 句 ---
+  [資訊] 文本: 該隻細妹仔斯文秀氣，當得人惜。
+  [資訊] 正在從 64 位 Speaker 中隨機選取 5 位...
+  ---------------------------------
+  [生成] 音檔編號: 5, Speaker: 'DF110K2002'
+  [生成] 預計輸出檔名: 0005-DF110K2002.wav
+/home/brian0427/miniconda3/envs/vits/lib/python3.10/site-packages/torch/nn/utils/weight_norm.py:30: UserWarning: torch.nn.utils.weight_norm is deprecated in favor of torch.nn.utils.parametrizations.weight_norm.
+  warnings.warn("torch.nn.utils.weight_norm is deprecated in favor of torch.nn.utils.parametrizations.weight_norm.")
+Building prefix dict from the default dictionary ...
+DEBUG:jieba:Building prefix dict from the default dictionary ...
+Loading model from cache /tmp/jieba.cache
+DEBUG:jieba:Loading model from cache /tmp/jieba.cache
+Loading model cost 0.991 seconds.
+DEBUG:jieba:Loading model cost 0.991 seconds.
+Prefix dict has been built successfully.
+DEBUG:jieba:Prefix dict has been built successfully.
+ㄍㄞˉ ㄓˉ ㄒㄧˋㄇㄟˋ ㄗㄞˇ ㄙˉㄨㄣˊ ㄒㄧㄡˋㄑㄧˋ， ㄉㄤˉㄉㄜˊ ㄖㄣˊㄒㄧˉ。
+ length:47
+ length:47
+  [成功] 已將紀錄寫入 test_random5.jsonl
+  ---------------------------------
+  [生成] 音檔編號: 6, Speaker: 'DF111J2019'
+  [生成] 預計輸出檔名: 0006-DF111J2019.wav
+/home/brian0427/miniconda3/envs/vits/lib/python3.10/site-packages/torch/nn/utils/weight_norm.py:30: UserWarning: torch.nn.utils.weight_norm is deprecated in favor of torch.nn.utils.parametrizations.weight_norm.
+  warnings.warn("torch.nn.utils.weight_norm is deprecated in favor of torch.nn.utils.parametrizations.weight_norm.")
+Building prefix dict from the default dictionary ...
+DEBUG:jieba:Building prefix dict from the default dictionary ...
+Loading model from cache /tmp/jieba.cache
+DEBUG:jieba:Loading model from cache /tmp/jieba.cache
+Loading model cost 0.980 seconds.
+DEBUG:jieba:Loading model cost 0.980 seconds.
+Prefix dict has been built successfully.
+DEBUG:jieba:Prefix dict has been built successfully.
+ㄍㄞˉ ㄓˉ ㄒㄧˋㄇㄟˋ ㄗㄞˇ ㄙˉㄨㄣˊ ㄒㄧㄡˋㄑㄧˋ， ㄉㄤˉㄉㄜˊ ㄖㄣˊㄒㄧˉ。
+ length:47
+ length:47
+  [成功] 已將紀錄寫入 test_random5.jsonl
+  ---------------------------------
+  [生成] 音檔編號: 7, Speaker: 'DM111K2001'
+  [生成] 預計輸出檔名: 0007-DM111K2001.wav
+Traceback (most recent call last):
+  File "/mnt/md0/user_brian0427/VITS-fast-fine-tuning/cmd_inference.py", line 30, in <module>
+    import librosa
+  File "/home/brian0427/miniconda3/envs/vits/lib/python3.10/site-packages/librosa/__init__.py", line 209, in <module>
+    from . import core
+  File "/home/brian0427/miniconda3/envs/vits/lib/python3.10/site-packages/librosa/core/__init__.py", line 5, in <module>
+    from .convert import *  # pylint: disable=wildcard-import
+  File "/home/brian0427/miniconda3/envs/vits/lib/python3.10/site-packages/librosa/core/convert.py", line 7, in <module>
+    from . import notation
+  File "/home/brian0427/miniconda3/envs/vits/lib/python3.10/site-packages/librosa/core/notation.py", line 8, in <module>
+    from ..util.exceptions import ParameterError
+  File "/home/brian0427/miniconda3/envs/vits/lib/python3.10/site-packages/librosa/util/__init__.py", line 77, in <module>
+    from .utils import *  # pylint: disable=wildcard-import
+  File "/home/brian0427/miniconda3/envs/vits/lib/python3.10/site-packages/librosa/util/utils.py", line 9, in <module>
+    import numba
+  File "/home/brian0427/miniconda3/envs/vits/lib/python3.10/site-packages/numba/__init__.py", line 73, in <module>
+    from numba.core import config
+  File "/home/brian0427/miniconda3/envs/vits/lib/python3.10/site-packages/numba/core/config.py", line 11, in <module>
+    import yaml
+  File "/home/brian0427/miniconda3/envs/vits/lib/python3.10/site-packages/yaml/__init__.py", line 8, in <module>
+    from .loader import *
+  File "/home/brian0427/miniconda3/envs/vits/lib/python3.10/site-packages/yaml/loader.py", line 9, in <module>
+    from .resolver import *
+  File "/home/brian0427/miniconda3/envs/vits/lib/python3.10/site-packages/yaml/resolver.py", line 209, in <module>
+    re.compile(r'''^(?:[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9]
+  File "/home/brian0427/miniconda3/envs/vits/lib/python3.10/re.py", line 251, in compile
+    return _compile(pattern, flags)
+  File "/home/brian0427/miniconda3/envs/vits/lib/python3.10/re.py", line 303, in _compile
+    p = sre_compile.compile(pattern, flags)
+  File "/home/brian0427/miniconda3/envs/vits/lib/python3.10/sre_compile.py", line 792, in compile
+    code = _code(p, flags)
+  File "/home/brian0427/miniconda3/envs/vits/lib/python3.10/sre_compile.py", line 631, in _code
+    _compile(code, p.data, flags)
+  File "/home/brian0427/miniconda3/envs/vits/lib/python3.10/sre_compile.py", line 225, in _compile
+    _compile(code, av, flags)
+  File "/home/brian0427/miniconda3/envs/vits/lib/python3.10/sre_compile.py", line 225, in _compile
+    _compile(code, av, flags)
+  File "/home/brian0427/miniconda3/envs/vits/lib/python3.10/sre_compile.py", line 164, in _compile
+    _compile(code, av[2], flags)
+  File "/home/brian0427/miniconda3/envs/vits/lib/python3.10/sre_compile.py", line 136, in _compile
+    charset, hascased = _optimize_charset(av, iscased, tolower, fixes)
+  File "/home/brian0427/miniconda3/envs/vits/lib/python3.10/sre_compile.py", line 367, in _optimize_charset
+    q = charmap.find(0, p)
+KeyboardInterrupt

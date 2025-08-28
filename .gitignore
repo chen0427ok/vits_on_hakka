@@ -1,0 +1,24 @@
+# secrets
+hackathon/src/config/.env
+hackathon/src/config/google_cloud_credentials.json
+*.env
+*.pem
+*.p12
+*.key
+*credentials*.json
+
+# caches / results you列過的
+.idea/
+tts_new_dapu_result_random5/
+tts_new_zf_result_random5/
+tts_old_dapu_result_random5/
+tts_old_zf_result_random5/
+zf_generate_result/
+__pycache__/
+
+# common
+node_modules/
+dist/
+build/
+*.log
+*.pyc
